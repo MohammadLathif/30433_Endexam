@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: .
+    container_name: hospital_backend
+    ports:
+      - "8085:8085"
+    volumes:
+      - backend_data:/app/data
+    environment:
+      - JAVA_OPTS=
+    restart: always
+
+volumes:
+  backend_data:
